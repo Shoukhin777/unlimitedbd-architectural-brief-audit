@@ -1,0 +1,9 @@
+{
+  "required": {
+    "office": 20,
+    "store": 5
+  },
+  "proposed": {
+    "office": 18
+  }
+}
